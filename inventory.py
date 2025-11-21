@@ -34,5 +34,4 @@ class Item:
         self.item_type = item_type
 
 player_inventory = Inventory()
-player_inventory.add_item(Item("Longsword", 5, "Two-Handed_Sword"))
-player_inventory.remove_item(input("What item to remove?"))
+
